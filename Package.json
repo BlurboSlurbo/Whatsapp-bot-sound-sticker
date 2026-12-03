@@ -1,0 +1,14 @@
+
+{
+  "name": "whatsapp-sound-sticker-bot",
+  "version": "1.0.0",
+  "description": "WhatsApp Sound Sticker Bot",
+  "main": "index.js",
+  "scripts": {
+    "start": "node index.js"
+  },
+  "dependencies": {
+    "@whiskeysockets/baileys": "^6.7.18",
+    "pino": "^9.6.0"
+  }
+}
